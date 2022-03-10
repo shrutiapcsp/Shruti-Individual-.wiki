@@ -1,6 +1,3 @@
-requiring 5.1, 5.2 notes and actions(See "GitHub pages actions" at the bottom of each TPT page on cspcoders 
-
-
 **5.1**
 Notes:
 
