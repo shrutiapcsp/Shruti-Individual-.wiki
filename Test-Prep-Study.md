@@ -3,8 +3,11 @@ Notes:
 
 1. Come up with three of your own Beneficial and corresponding Harmful Effects of Computing:
 
-
+Social Media: benefits- allows for people to communicate on a global scale, harmful- cyberbullying
+Email: benefits- allow for people to send mail instantaneously virtually, harmful- phishing attempts or viruses
+Automated vehicles: benefits- no need for drivers, makes life easier, harmful- safety concerns if new circumstance comes.
 2. Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
+Dopamine issues are real. Dopamine is a neurotransmitter and therefore affects our brain chemistry and the firing of neurons. Our personal reward center can influence how we act in situations. My phone can sometimes affect my personal study and success in High School because social media apps and text messages can affect my concentration in classes. 
 
 **5.2**
 Notes:
